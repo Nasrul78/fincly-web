@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" fill="none">
+  <rect width="800" height="200" fill="#fdfdfd"/>
+  <g transform="translate(150, 56)">
+    <path d="M0 0V90M0 0H70M0 40L25 40L40 20L60 45" stroke="#7033ff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="250" y="145" text-anchor="start" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="700" font-size="120px" fill="#7033ff">Fincly</text>
+</svg>
