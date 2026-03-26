@@ -1,9 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nasrul78/fincly-web/main/public/fincly-wordmark-dark.svg">
-  <img src="https://raw.githubusercontent.com/nasrul78/fincly-web/main/public/fincly-wordmark-light.svg" alt="Fincly" height="60">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nasrul78/fincly-web/main/public/fincly-wordmark-dark.svg">
+    <img src="https://raw.githubusercontent.com/nasrul78/fincly-web/main/public/fincly-wordmark-light.svg" alt="Fincly" height="60">
+  </picture>
 
-> WIP — under active development
+  <p><em>WIP — under active development</em></p>
+</div>
 
 The personal finance tracker you knew you always needed. Built with React and TypeScript, consuming the [Spendly](https://github.com/nasrul78/spendly-api) REST API. Track income and expenses, manage categories, set budgets, and visualize spending habits.
 
